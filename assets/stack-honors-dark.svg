@@ -1,174 +1,155 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="04 — Architecture Stack and Selected Honors">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 318" width="840" height="318" role="img" aria-label="03 — Stack and Honors">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
       .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
-
-      @keyframes ledHalo {
-        0%, 100% { transform: scale(1); opacity: 0.14; }
-        22% { transform: scale(2.1); opacity: 0.48; }
-        48% { transform: scale(1.1); opacity: 0.12; }
-      }
-      @keyframes ledCore {
-        0%, 100% { opacity: 0.72; }
-        22% { opacity: 1; }
-        48% { opacity: 0.72; }
-      }
       @keyframes topShimmer {
         0% { transform: translateX(-240px); opacity: 0; }
         14% { opacity: 0.9; }
-        58% { transform: translateX(880px); opacity: 0.9; }
-        66%, 100% { transform: translateX(880px); opacity: 0; }
+        58% { transform: translateX(860px); opacity: 0.9; }
+        66%, 100% { transform: translateX(860px); opacity: 0; }
       }
       @keyframes dashBreath {
         0%, 100% { opacity: 0.95; }
-        50% { opacity: 0.58; }
+        50% { opacity: 0.56; }
       }
-
-      .led-h1 { animation: ledHalo 5.2s ease-in-out 0s infinite; }
-      .led-c1 { animation: ledCore 5.2s ease-in-out 0s infinite; }
-      .led-h2 { animation: ledHalo 5.2s ease-in-out 1.3s infinite; }
-      .led-c2 { animation: ledCore 5.2s ease-in-out 1.3s infinite; }
-      .led-h3 { animation: ledHalo 5.2s ease-in-out 2.6s infinite; }
-      .led-c3 { animation: ledCore 5.2s ease-in-out 2.6s infinite; }
-      .led-h4 { animation: ledHalo 5.2s ease-in-out 3.9s infinite; }
-      .led-c4 { animation: ledCore 5.2s ease-in-out 3.9s infinite; }
-      .top-shimmer { animation: topShimmer 7.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @keyframes dotHalo {
+        0%, 100% { transform: scale(1); opacity: 0.14; }
+        24% { transform: scale(2.25); opacity: 0.45; }
+        52% { transform: scale(1.1); opacity: 0.12; }
+      }
+      @keyframes dotCore {
+        0%, 100% { opacity: 0.78; }
+        24% { opacity: 1; }
+        52% { opacity: 0.78; }
+      }
+      .top-shimmer { animation: topShimmer 7.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       .iris-dash { animation: dashBreath 5.4s ease-in-out infinite; }
+      .lh1 { animation: dotHalo 5.2s ease-in-out 0s infinite; }
+      .lc1 { animation: dotCore 5.2s ease-in-out 0s infinite; }
+      .lh2 { animation: dotHalo 5.2s ease-in-out 1.3s infinite; }
+      .lc2 { animation: dotCore 5.2s ease-in-out 1.3s infinite; }
+      .lh3 { animation: dotHalo 5.2s ease-in-out 2.6s infinite; }
+      .lc3 { animation: dotCore 5.2s ease-in-out 2.6s infinite; }
+      .lh4 { animation: dotHalo 5.2s ease-in-out 3.9s infinite; }
+      .lc4 { animation: dotCore 5.2s ease-in-out 3.9s infinite; }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
       }
     </style>
 
     <linearGradient id="shIris" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff4fc3"/>
-      <stop offset="34%" stop-color="#ff8a3d"/>
-      <stop offset="54%" stop-color="#ffd36e"/>
-      <stop offset="76%" stop-color="#b06bff"/>
-      <stop offset="100%" stop-color="#3d7bff"/>
+      <stop offset="0%" stop-color="#ff5ec8"/>
+      <stop offset="32%" stop-color="#ff964f"/>
+      <stop offset="52%" stop-color="#ffd97d"/>
+      <stop offset="76%" stop-color="#b97cff"/>
+      <stop offset="100%" stop-color="#5294ff"/>
     </linearGradient>
 
     <linearGradient id="shSheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.82"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <pattern id="shDots" width="6" height="6" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.65" fill="#3a4054" fill-opacity="0.65"/>
-    </pattern>
-
-    <radialGradient id="shFade" cx="96%" cy="90%" r="28%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-
-    <mask id="shMask">
-      <rect x="28" y="38" width="784" height="190" fill="url(#shFade)"/>
-    </mask>
-
-    <clipPath id="shPanelClip">
-      <rect x="28" y="38" width="784" height="190" rx="14"/>
+    <clipPath id="shCardClip">
+      <rect x="42" y="46" width="756" height="244" rx="16"/>
     </clipPath>
 
     <clipPath id="shTopLine">
-      <rect x="28" y="38" width="784" height="1.5"/>
+      <rect x="42" y="46" width="756" height="1.6"/>
     </clipPath>
   </defs>
 
-  <!-- Unified Canvas Band (x=4..836, flat top & bottom) -->
-  <rect x="4" y="0" width="832" height="240" fill="#14161e"/>
-  <line x1="4.5" y1="0" x2="4.5" y2="240" stroke="#2a2e3d" stroke-width="1"/>
-  <line x1="835.5" y1="0" x2="835.5" y2="240" stroke="#2a2e3d" stroke-width="1"/>
+  <!-- Pure Matte Unified Canvas Band (28px bottom breathing y=290..318) -->
+  <rect x="4" y="0" width="832" height="318" fill="#11131a"/>
+  <line x1="4.5" y1="0" x2="4.5" y2="318" stroke="#232735" stroke-width="1"/>
+  <line x1="835.5" y1="0" x2="835.5" y2="318" stroke="#232735" stroke-width="1"/>
 
-  <!-- Integrated Internal Section Divider + Eyebrow -->
-  <line x1="28" y1="1" x2="812" y2="1" stroke="#232736" stroke-width="1"/>
-  <text x="28" y="25.5" class="mono" font-size="10.5" font-weight="700" fill="#f3f4f8" letter-spacing="0.8">04</text>
-  <rect x="49" y="21.1" width="18" height="1.8" rx="0.9" fill="url(#shIris)" class="iris-dash"/>
-  <text x="76" y="25.5" class="mono" font-size="10.5" font-weight="600" fill="#b8bccb" letter-spacing="1.5">ARCHITECTURE STACK &amp; HONORS</text>
-  <text x="812" y="25.5" class="mono" font-size="9.5" font-weight="600" fill="#686d80" text-anchor="end" letter-spacing="1.2">TOOLKIT · RECOGNITION</text>
+  <!-- Subtle Section Divider + Single Clean Eyebrow (NO duplicate sub-headers!) -->
+  <line x1="42" y1="6" x2="798" y2="6" stroke="#222736" stroke-width="1"/>
+  <text x="42" y="32" class="mono" font-size="10" font-weight="700" fill="#f4f6fb" letter-spacing="0.8">03</text>
+  <rect x="61" y="27.8" width="16" height="1.6" rx="0.8" fill="url(#shIris)" class="iris-dash"/>
+  <text x="85" y="32" class="mono" font-size="10" font-weight="600" fill="#9ca3b8" letter-spacing="1.5">STACK &amp; HONORS</text>
+  <text x="798" y="32" class="mono" font-size="9.5" font-weight="600" fill="#636b82" text-anchor="end" letter-spacing="1.3">CORE  ·  RECOGNITION</text>
 
-  <!-- EXACT TWIN Elevated Inset Sub-Panel (x=28..812, y=38..228, rx=14) -->
-  <g clip-path="url(#shPanelClip)">
-    <rect x="28" y="38" width="784" height="190" fill="#1a1d27"/>
-    <rect x="520" y="38" width="292" height="190" fill="url(#shDots)" mask="url(#shMask)"/>
+  <!-- 100% Pixel-Twin Elevated Card (x=42..798, y=46..290, rx=16) -->
+  <rect x="41.2" y="45.2" width="757.6" height="245.6" rx="16.8" fill="none" stroke="#0b0d13" stroke-width="1"/>
+  <g clip-path="url(#shCardClip)">
+    <rect x="42" y="46" width="756" height="244" fill="#171a24"/>
     <g clip-path="url(#shTopLine)">
-      <rect x="28" y="38" width="784" height="1.5" fill="url(#shIris)" opacity="0.58"/>
-      <rect x="28" y="37.8" width="200" height="2" fill="url(#shSheen)" class="top-shimmer"/>
+      <rect x="42" y="46" width="756" height="1.6" fill="url(#shIris)" opacity="0.55"/>
+      <rect x="42" y="45.8" width="190" height="2" fill="url(#shSheen)" class="top-shimmer"/>
     </g>
+    <line x1="58" y1="48" x2="782" y2="48" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
   </g>
-  <rect x="28.5" y="38.5" width="783" height="189" rx="13.5" fill="none" stroke="#272b3a" stroke-width="1"/>
+  <rect x="42.5" y="46.5" width="755" height="243" rx="15.5" fill="none" stroke="#262b3b" stroke-width="1"/>
 
-  <!-- Twin 34px Uppercase Mono Header Band (identical baseline & hairline y=71.5 to 03) -->
-  <text x="48" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">ARCHITECTURE STACK</text>
-  <text x="456" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">SELECTED HONORS</text>
-  <line x1="44" y1="71.5" x2="796" y2="71.5" stroke="#232736" stroke-width="1"/>
+  <!-- Delicate Center Spine (x=420) + 3 Horizontal Row Dividers (exact 54px rhythm) -->
+  <line x1="420" y1="64" x2="420" y2="272" stroke="#222736" stroke-width="1"/>
+  <line x1="66" y1="114" x2="774" y2="114" stroke="#222736" stroke-width="1"/>
+  <line x1="66" y1="168" x2="774" y2="168" stroke="#222736" stroke-width="1"/>
+  <line x1="66" y1="222" x2="774" y2="222" stroke="#222736" stroke-width="1"/>
 
-  <!-- Subtle Vertical Column Hairline -->
-  <line x1="440" y1="49" x2="440" y2="217" stroke="#232736" stroke-width="1"/>
-
-  <!-- LEFT COLUMN: 4 Architecture Stack Tracks -->
+  <!-- LEFT COLUMN (4 rows x 54px: y=60..114, 114..168, 168..222, 222..276) -->
   <g>
-    <!-- Track 1 (y=72..111) -->
-    <g transform="translate(48.5, 85.5)">
-      <circle cx="0" cy="0" r="3" fill="#a78bfa" class="led-h1"/>
-      <rect x="-2.5" y="-2.5" width="5" height="5" rx="1.3" fill="#a78bfa" class="led-c1"/>
+    <!-- Row 1: AGENTS -->
+    <g transform="translate(69, 77)">
+      <circle cx="0" cy="0" r="2.8" fill="#b97cff" class="lh1"/>
+      <circle cx="0" cy="0" r="2.4" fill="#b97cff" class="lc1"/>
     </g>
-    <text x="59" y="88.5" class="mono" font-size="8.8" font-weight="700" fill="#858a9e" letter-spacing="1.15">AGENT FLEET</text>
-    <text x="48" y="103" class="sans" font-size="11.4" font-weight="500" fill="#f3f4f8">Claude Agent SDK  ·  Claude Code  ·  MCP  ·  LangGraph  ·  RAG</text>
-    <line x1="44" y1="111" x2="796" y2="111" stroke="#232736" stroke-width="1"/>
+    <text x="80" y="80" class="mono" font-size="9" font-weight="700" fill="#636b82" letter-spacing="1.25">AGENTS</text>
+    <text x="66" y="100" class="sans" font-size="13.2" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">Claude SDK  ·  MCP  ·  LangGraph</text>
 
-    <!-- Track 2 (y=111..150) -->
-    <g transform="translate(48.5, 124.5)">
-      <circle cx="0" cy="0" r="3" fill="#60a5fa" class="led-h2"/>
-      <rect x="-2.5" y="-2.5" width="5" height="5" rx="1.3" fill="#60a5fa" class="led-c2"/>
+    <!-- Row 2: SYSTEMS -->
+    <g transform="translate(69, 131)">
+      <circle cx="0" cy="0" r="2.8" fill="#60a5fa" class="lh2"/>
+      <circle cx="0" cy="0" r="2.4" fill="#60a5fa" class="lc2"/>
     </g>
-    <text x="59" y="127.5" class="mono" font-size="8.8" font-weight="700" fill="#858a9e" letter-spacing="1.15">SYSTEMS &amp; FULL-STACK</text>
-    <text x="48" y="142" class="sans" font-size="11.4" font-weight="500" fill="#f3f4f8">Rust (Tokio / Axum)  ·  Python  ·  TypeScript  ·  React 19  ·  Node</text>
-    <line x1="44" y1="150" x2="796" y2="150" stroke="#232736" stroke-width="1"/>
+    <text x="80" y="134" class="mono" font-size="9" font-weight="700" fill="#636b82" letter-spacing="1.25">SYSTEMS</text>
+    <text x="66" y="154" class="sans" font-size="13.2" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">Rust  ·  TypeScript  ·  Python</text>
 
-    <!-- Track 3 (y=150..189) -->
-    <g transform="translate(48.5, 163.5)">
-      <circle cx="0" cy="0" r="3" fill="#fb923c" class="led-h3"/>
-      <rect x="-2.5" y="-2.5" width="5" height="5" rx="1.3" fill="#fb923c" class="led-c3"/>
+    <!-- Row 3: PHYSICAL AI -->
+    <g transform="translate(69, 185)">
+      <circle cx="0" cy="0" r="2.8" fill="#ff964f" class="lh3"/>
+      <circle cx="0" cy="0" r="2.4" fill="#ff964f" class="lc3"/>
     </g>
-    <text x="59" y="166.5" class="mono" font-size="8.8" font-weight="700" fill="#858a9e" letter-spacing="1.15">PHYSICAL &amp; EDGE AI</text>
-    <text x="48" y="181" class="sans" font-size="11.4" font-weight="500" fill="#f3f4f8">ESP32-S3  ·  Amlogic NPU  ·  Gemma 4  ·  SmolVLA  ·  SO-ARM101</text>
-    <line x1="44" y1="189" x2="796" y2="189" stroke="#232736" stroke-width="1"/>
+    <text x="80" y="188" class="mono" font-size="9" font-weight="700" fill="#636b82" letter-spacing="1.25">PHYSICAL AI</text>
+    <text x="66" y="208" class="sans" font-size="13.2" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">ESP32-S3  ·  Gemma 4  ·  SmolVLA</text>
 
-    <!-- Track 4 (y=189..228) -->
-    <g transform="translate(48.5, 202.5)">
-      <circle cx="0" cy="0" r="3" fill="#f472b6" class="led-h4"/>
-      <rect x="-2.5" y="-2.5" width="5" height="5" rx="1.3" fill="#f472b6" class="led-c4"/>
+    <!-- Row 4: AI MEDIA -->
+    <g transform="translate(69, 239)">
+      <circle cx="0" cy="0" r="2.8" fill="#ff5ec8" class="lh4"/>
+      <circle cx="0" cy="0" r="2.4" fill="#ff5ec8" class="lc4"/>
     </g>
-    <text x="59" y="205.5" class="mono" font-size="8.8" font-weight="700" fill="#858a9e" letter-spacing="1.15">AI MEDIA &amp; CRAFT</text>
-    <text x="48" y="219.5" class="sans" font-size="11.4" font-weight="500" fill="#f3f4f8">Seedance 2.0  ·  Seedream 5.0  ·  MiniMax TTS  ·  Figma  ·  AE</text>
+    <text x="80" y="242" class="mono" font-size="9" font-weight="700" fill="#636b82" letter-spacing="1.25">AI MEDIA</text>
+    <text x="66" y="262" class="sans" font-size="13.2" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">Seedance  ·  MiniMax  ·  Figma</text>
   </g>
 
-  <!-- RIGHT COLUMN: 4 Verified Honors with recessed mono year mini-pills matching 03 -->
+  <!-- RIGHT COLUMN (4 rows x 54px, minimalist year pills w=54 h=22 rx=7) -->
   <g>
-    <!-- Honor 1 -->
-    <rect x="456.5" y="80.5" width="54" height="21" rx="6" fill="#0f1118" stroke="#262b3a" stroke-width="1"/>
-    <text x="483.5" y="94.2" class="mono" font-size="9.2" font-weight="700" fill="#60a5fa" text-anchor="middle">2026</text>
-    <text x="522" y="89" class="sans" font-size="11.5" font-weight="600" fill="#f3f4f8">Google Cloud AI Builder Cup</text>
-    <text x="522" y="103" class="sans" font-size="10.5" font-weight="400" fill="#858a9e">Global Top 10 · APAC Featured Builder</text>
+    <!-- Honor 1: 2026 Cobalt Highlight -->
+    <rect x="444.5" y="76" width="54" height="22" rx="7" fill="#152238" stroke="#253d66" stroke-width="1"/>
+    <text x="471.5" y="90.3" class="mono" font-size="9.5" font-weight="700" fill="#60a5fa" text-anchor="middle">2026</text>
+    <text x="512" y="84.5" class="sans" font-size="13" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">Google Cloud AI Builder Cup</text>
+    <text x="512" y="101" class="sans" font-size="11.2" font-weight="400" fill="#636b82">Global Top 10</text>
 
     <!-- Honor 2 -->
-    <rect x="456.5" y="119.5" width="54" height="21" rx="6" fill="#0f1118" stroke="#262b3a" stroke-width="1"/>
-    <text x="483.5" y="133.2" class="mono" font-size="9.2" font-weight="700" fill="#b8bccb" text-anchor="middle">2026</text>
-    <text x="522" y="128" class="sans" font-size="11.5" font-weight="600" fill="#f3f4f8">Four Invention Patents</text>
-    <text x="522" y="142" class="sans" font-size="10.5" font-weight="400" fill="#858a9e">SDMC · Dual-Screen UX &amp; Digital Humans</text>
+    <rect x="444.5" y="130" width="54" height="22" rx="7" fill="#0d0f16" stroke="#212534" stroke-width="1"/>
+    <text x="471.5" y="144.3" class="mono" font-size="9.5" font-weight="700" fill="#9ca3b8" text-anchor="middle">2026</text>
+    <text x="512" y="138.5" class="sans" font-size="13" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">4 Invention Patents</text>
+    <text x="512" y="155" class="sans" font-size="11.2" font-weight="400" fill="#636b82">Dual-Screen &amp; AI</text>
 
     <!-- Honor 3 -->
-    <rect x="456.5" y="158.5" width="54" height="21" rx="6" fill="#0f1118" stroke="#262b3a" stroke-width="1"/>
-    <text x="483.5" y="172.2" class="mono" font-size="9.2" font-weight="700" fill="#b8bccb" text-anchor="middle">2026</text>
-    <text x="522" y="167" class="sans" font-size="11.5" font-weight="600" fill="#f3f4f8">143 Engineers Taught</text>
-    <text x="522" y="181" class="sans" font-size="10.5" font-weight="400" fill="#858a9e">Agentic Coding Workflows · 5 Sessions</text>
+    <rect x="444.5" y="184" width="54" height="22" rx="7" fill="#0d0f16" stroke="#212534" stroke-width="1"/>
+    <text x="471.5" y="198.3" class="mono" font-size="9.5" font-weight="700" fill="#9ca3b8" text-anchor="middle">2026</text>
+    <text x="512" y="192.5" class="sans" font-size="13" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">143 Engineers Taught</text>
+    <text x="512" y="209" class="sans" font-size="11.2" font-weight="400" fill="#636b82">Agentic Coding</text>
 
     <!-- Honor 4 -->
-    <rect x="456.5" y="197.5" width="54" height="21" rx="6" fill="#0f1118" stroke="#262b3a" stroke-width="1"/>
-    <text x="483.5" y="211.2" class="mono" font-size="8.8" font-weight="700" fill="#b8bccb" text-anchor="middle">2019–25</text>
-    <text x="522" y="206" class="sans" font-size="11.5" font-weight="600" fill="#f3f4f8">HP &amp; Thrasio Hackathon Champion</text>
-    <text x="522" y="219.5" class="sans" font-size="10.5" font-weight="400" fill="#858a9e">Dream Factory 2019 · Stack Tank 2025</text>
+    <rect x="444.5" y="238" width="54" height="22" rx="7" fill="#0d0f16" stroke="#212534" stroke-width="1"/>
+    <text x="471.5" y="252.3" class="mono" font-size="9" font-weight="700" fill="#9ca3b8" text-anchor="middle">2019–25</text>
+    <text x="512" y="246.5" class="sans" font-size="13" font-weight="600" fill="#f4f6fb" letter-spacing="-0.15">2× Hackathon Champion</text>
+    <text x="512" y="263" class="sans" font-size="11.2" font-weight="400" fill="#636b82">HP  ·  Thrasio</text>
   </g>
 </svg>
