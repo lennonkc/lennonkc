@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 192" width="546" height="192" role="img" aria-label="Kuncheng Li — One engineer, a fleet of 20+ AI agents · 20+ Agents · 14 Products · 54B Tokens">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes liGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.84; }
+      }
+      .li-glow { animation: liGlow 6.0s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+
+    <linearGradient id="irisLi" gradientUnits="userSpaceOnUse" x1="254" y1="26" x2="290" y2="66">
+      <stop offset="0%" stop-color="#ff5ec8"/>
+      <stop offset="32%" stop-color="#ff964f"/>
+      <stop offset="52%" stop-color="#ffd97d"/>
+      <stop offset="76%" stop-color="#b97cff"/>
+      <stop offset="100%" stop-color="#5294ff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure Matte Unified Canvas (x=4..546.5, ZERO right/top/bottom border for 0.0px WebP merge) -->
+  <rect x="4" y="0" width="542.5" height="192" fill="#11131a"/>
+  <line x1="4.5" y1="0" x2="4.5" y2="192" stroke="#232735" stroke-width="1"/>
+
+  <!-- Monumental Hero Typography (aligned to x=42 luxury grid) -->
+  <text x="41" y="64" class="sans" font-size="46" font-weight="700" letter-spacing="-1.4">
+    <tspan fill="#f4f6fb">Kuncheng </tspan><tspan fill="url(#irisLi)" class="li-glow">Li</tspan>
+  </text>
+
+  <text x="42" y="98" class="sans" font-size="15.5" font-weight="500" letter-spacing="-0.2">
+    <tspan fill="#9ca3b8">One engineer, a fleet of </tspan><tspan fill="#f4f6fb" font-weight="600">20+ AI agents.</tspan>
+  </text>
+
+  <!-- Borderless Horizontal 3-Column Stat Strip (x=42..354, optically flush with tagline) -->
+  <g>
+    <!-- Column 1: 20+ AGENTS -->
+    <text x="42" y="152" class="mono" font-size="24" font-weight="700" fill="#f4f6fb" letter-spacing="-0.7">20+</text>
+    <text x="42" y="171" class="mono" font-size="8.8" font-weight="600" fill="#636b82" letter-spacing="1.45">AGENTS</text>
+
+    <line x1="126" y1="133" x2="126" y2="173" stroke="#222736" stroke-width="1"/>
+
+    <!-- Column 2: 14 PRODUCTS -->
+    <text x="154" y="152" class="mono" font-size="24" font-weight="700" fill="#f4f6fb" letter-spacing="-0.7">14</text>
+    <text x="154" y="171" class="mono" font-size="8.8" font-weight="600" fill="#636b82" letter-spacing="1.45">PRODUCTS</text>
+
+    <line x1="252" y1="133" x2="252" y2="173" stroke="#222736" stroke-width="1"/>
+
+    <!-- Column 3: 54B TOKENS -->
+    <text x="280" y="152" class="mono" font-size="24" font-weight="700" fill="#f4f6fb" letter-spacing="-0.7">54B</text>
+    <text x="280" y="171" class="mono" font-size="8.8" font-weight="600" fill="#636b82" letter-spacing="1.45">TOKENS</text>
+  </g>
+</svg>

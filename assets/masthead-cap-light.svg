@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 216" width="840" height="216" role="img" aria-label="Kuncheng Li — One engineer, a fleet of 20+ AI agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 48" width="840" height="48" role="img" aria-label="Kuncheng Li — Shenzhen · AI Engineer">
   <defs>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
       .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
 
       @keyframes prismSheen {
@@ -11,8 +10,8 @@
         68%, 100% { transform: translateX(920px); opacity: 0; }
       }
       @keyframes bloomBreath {
-        0%, 100% { opacity: 0.10; }
-        50% { opacity: 0.22; }
+        0%, 100% { opacity: 0.09; }
+        50% { opacity: 0.20; }
       }
       @keyframes ringPulse {
         0% { transform: scale(1); opacity: 0.52; }
@@ -22,10 +21,6 @@
       @keyframes dotBreath {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.55; }
-      }
-      @keyframes liGlow {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.84; }
       }
       @keyframes kcSheen {
         0%, 18% { transform: translateX(-48px); opacity: 0; }
@@ -38,7 +33,6 @@
       .iris-bloom { animation: bloomBreath 6.4s ease-in-out infinite; }
       .ring-pulse { animation: ringPulse 3.6s ease-out infinite; }
       .dot-breath { animation: dotBreath 3.6s ease-in-out infinite; }
-      .li-glow { animation: liGlow 6.4s ease-in-out infinite; }
       .kc-sheen { animation: kcSheen 7.0s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -46,14 +40,6 @@
     </style>
 
     <linearGradient id="irisLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff4fc3"/>
-      <stop offset="32%" stop-color="#ff8a3d"/>
-      <stop offset="52%" stop-color="#ffd36e"/>
-      <stop offset="76%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#3b82f6"/>
-    </linearGradient>
-
-    <linearGradient id="irisLi" gradientUnits="userSpaceOnUse" x1="254" y1="84" x2="292" y2="122">
       <stop offset="0%" stop-color="#ff4fc3"/>
       <stop offset="32%" stop-color="#ff8a3d"/>
       <stop offset="52%" stop-color="#ffd36e"/>
@@ -78,12 +64,13 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
+    <!-- Tight blur radius (stdDeviation=5.5) guarantees 0.00% bloom bleed at y=48 seam -->
     <filter id="prismBloom" x="-4%" y="-160%" width="108%" height="440%">
-      <feGaussianBlur stdDeviation="8"/>
+      <feGaussianBlur stdDeviation="5.5"/>
     </filter>
 
     <clipPath id="topCapClip">
-      <path d="M 4,216 V 28 A 24,24 0 0 1 28,4 H 812 A 24,24 0 0 1 836,28 V 216 Z"/>
+      <path d="M 4,48 V 28 A 24,24 0 0 1 28,4 H 812 A 24,24 0 0 1 836,28 V 48 Z"/>
     </clipPath>
 
     <clipPath id="topPrismClip">
@@ -95,10 +82,10 @@
     </clipPath>
   </defs>
 
-  <!-- Serene Matte Unified Canvas Top Cap (rx=24 top corners, flush bottom y=216) -->
+  <!-- Unified Canvas Top Cap (rx=24 top corners, flush bottom y=48) -->
   <g clip-path="url(#topCapClip)">
-    <rect x="4" y="4" width="832" height="212" fill="#f5f6fa"/>
-    <rect x="28" y="2" width="784" height="8" fill="url(#irisLine)" filter="url(#prismBloom)" class="iris-bloom"/>
+    <rect x="4" y="4" width="832" height="44" fill="#f5f6fa"/>
+    <rect x="28" y="3" width="784" height="6" fill="url(#irisLine)" filter="url(#prismBloom)" class="iris-bloom"/>
     <g clip-path="url(#topPrismClip)">
       <rect x="4" y="4" width="832" height="2.2" fill="url(#irisLine)"/>
       <rect x="0" y="3.8" width="220" height="2.6" fill="url(#sheenGrad)" class="prism-sheen"/>
@@ -106,18 +93,18 @@
     <line x1="28" y1="6.8" x2="812" y2="6.8" stroke="#ffffff" stroke-opacity="0.9" stroke-width="0.8"/>
   </g>
 
-  <!-- Continuous Outer Frame Top + Side Rails -->
-  <path d="M 4.5,216 V 28 A 23.5,23.5 0 0 1 28,4.5 H 812 A 23.5,23.5 0 0 1 835.5,28 V 216" fill="none" stroke="#e2e5ef" stroke-width="1"/>
+  <!-- Continuous Outer Frame Top + Side Rails (x=4.5 & x=835.5, flush y=48) -->
+  <path d="M 4.5,48 V 28 A 23.5,23.5 0 0 1 28,4.5 H 812 A 23.5,23.5 0 0 1 835.5,28 V 48" fill="none" stroke="#e2e5ef" stroke-width="1"/>
 
-  <!-- Top Bar (y=34): Breathing micro-dot + SHENZHEN · AI ENGINEER | KC Anodized Stamp -->
-  <g transform="translate(45, 31)">
+  <!-- Top Bar (y=30): Breathing micro-dot + SHENZHEN · AI ENGINEER | KC Anodized Stamp -->
+  <g transform="translate(45, 29)">
     <circle cx="0" cy="0" r="2.8" fill="none" stroke="url(#irisLine)" stroke-width="1" class="ring-pulse"/>
     <circle cx="0" cy="0" r="2.3" fill="url(#irisLine)" class="dot-breath"/>
   </g>
-  <text x="57" y="34.2" class="mono" font-size="9.5" font-weight="600" fill="#8c92a4" letter-spacing="1.45">SHENZHEN  ·  AI ENGINEER</text>
+  <text x="57" y="32.2" class="mono" font-size="9.5" font-weight="600" fill="#8c92a4" letter-spacing="1.45">SHENZHEN  ·  AI ENGINEER</text>
 
   <!-- Anodized KC Hardware Stamp (34 x 24, rx=7, flush right to x=798) -->
-  <g transform="translate(764, 20)">
+  <g transform="translate(764, 17)">
     <rect x="-1" y="-1" width="36" height="26" rx="8" fill="none" stroke="#eef0f7" stroke-width="1"/>
     <g clip-path="url(#kcClip)">
       <rect x="0" y="0" width="34" height="24" fill="url(#kcFace)"/>
@@ -132,33 +119,5 @@
       </g>
     </g>
     <rect x="0.5" y="0.5" width="33" height="23" rx="6.5" fill="none" stroke="#dce0ec" stroke-width="1"/>
-  </g>
-
-  <!-- Monumental Hero Identity (x=42) -->
-  <text x="41" y="122" class="sans" font-size="46" font-weight="700" letter-spacing="-1.4">
-    <tspan fill="#0b0d14">Kuncheng </tspan><tspan fill="url(#irisLi)" class="li-glow">Li</tspan>
-  </text>
-
-  <text x="42" y="158" class="sans" font-size="16" font-weight="500" letter-spacing="-0.2">
-    <tspan fill="#5b6172">One engineer, a fleet of </tspan><tspan fill="#0b0d14" font-weight="600">20+ AI agents.</tspan>
-  </text>
-
-  <!-- Borderless 3-Column Typographic Stat Matrix (x=524..798) -->
-  <g>
-    <!-- Column 1: 20+ AGENTS -->
-    <text x="568" y="124" class="mono" font-size="26" font-weight="700" fill="#0b0d14" text-anchor="middle" letter-spacing="-0.8">20+</text>
-    <text x="568" y="146" class="mono" font-size="9" font-weight="600" fill="#8c92a4" text-anchor="middle" letter-spacing="1.4">AGENTS</text>
-
-    <line x1="615" y1="95" x2="615" y2="150" stroke="#e6e9f2" stroke-width="1"/>
-
-    <!-- Column 2: 14 PRODUCTS -->
-    <text x="661" y="124" class="mono" font-size="26" font-weight="700" fill="#0b0d14" text-anchor="middle" letter-spacing="-0.8">14</text>
-    <text x="661" y="146" class="mono" font-size="9" font-weight="600" fill="#8c92a4" text-anchor="middle" letter-spacing="1.4">PRODUCTS</text>
-
-    <line x1="707" y1="95" x2="707" y2="150" stroke="#e6e9f2" stroke-width="1"/>
-
-    <!-- Column 3: 54B TOKENS -->
-    <text x="754" y="124" class="mono" font-size="26" font-weight="700" fill="#0b0d14" text-anchor="middle" letter-spacing="-0.8">54B</text>
-    <text x="754" y="146" class="mono" font-size="9" font-weight="600" fill="#8c92a4" text-anchor="middle" letter-spacing="1.4">TOKENS</text>
   </g>
 </svg>
