@@ -3,14 +3,8 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
       .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
-      @keyframes spineFlow {
-        from { stroke-dashoffset: 96; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes haloPulse {
-        0% { transform: scale(0.95); opacity: 0.58; }
-        65%, 100% { transform: scale(1.38); opacity: 0; }
-      }
+      @keyframes spineFlow { from { stroke-dashoffset: 96; } to { stroke-dashoffset: 0; } }
+      @keyframes haloPulse { 0% { transform: scale(0.95); opacity: 0.58; } 65%, 100% { transform: scale(1.38); opacity: 0; } }
       
               @keyframes sweepHand { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
               @keyframes wavePulse { 0%, 100% { transform: scaleY(0.5); } 50% { transform: scaleY(1.1); } }
@@ -42,61 +36,55 @@
     </pattern>
   </defs>
 
-  <!-- Continuous Outer Shell (x=4..836, flush y=0..96) -->
-  <rect x="4" y="0" width="832" height="96" fill="#f5f5f8"/>
+  <!-- Unified Continuous Studio Canvas (x=4..836, flush y=0..96) -->
+  <rect x="4" y="0" width="832" height="96" fill="#f4f5f8"/>
   <line x1="4.5" y1="0" x2="4.5" y2="96" stroke="#dfe1ea" stroke-width="1"/>
   <line x1="835.5" y1="0" x2="835.5" y2="96" stroke="#dfe1ea" stroke-width="1"/>
 
   <!-- Central 6px Dot-Matrix Spine (x=390..450, flush y=0..96) -->
-  <rect x="390" y="0" width="60" height="96" fill="#ececf2"/>
+  <rect x="390" y="0" width="60" height="96" fill="#ebedf4"/>
   <rect x="390" y="0" width="60" height="96" fill="url(#dot6)"/>
   <line x1="390.5" y1="0" x2="390.5" y2="96" stroke="#dfe1ea" stroke-width="1"/>
   <line x1="449.5" y1="0" x2="449.5" y2="96" stroke="#dfe1ea" stroke-width="1"/>
 
-  <!-- Kinetic Iridescent Signal Flowing Down Spine Centerline -->
+  <!-- Flowing Iridescent Spine Signal -->
   <line x1="420" y1="0" x2="420" y2="96" stroke="#dfe1ea" stroke-width="1.4"/>
   <line x1="420" y1="0" x2="420" y2="96" stroke="url(#irisV)" stroke-width="2.4" stroke-linecap="round" class="spine-pulse"/>
 
-  <!-- Horizontal Connector Rod -->
-  <rect x="437" y="45.5" width="37" height="5" rx="2.5" fill="#ffffff" stroke="#dfe1ea" stroke-width="0.9"/>
+  <!-- Connector Rod -->
+  <rect x="437" y="45.5" width="29" height="5" rx="2.5" fill="#ffffff" stroke="#e4e6ef" stroke-width="0.9"/>
 
-  <!-- Center Station Pin with Pulsing Staggered Accent Halo Ring -->
+  <!-- Numbered Station Pin -->
   <circle cx="420" cy="48" r="17" fill="none" stroke="#14b8a6" stroke-width="2.2" class="pin-halo"/>
   <circle cx="420" cy="48" r="16.5" fill="url(#stGrad)"/>
   <circle cx="420" cy="48" r="13.5" fill="#17181d" stroke="#343744" stroke-width="0.9"/>
   <text x="420" y="51.8" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#ffffff" letter-spacing="0.4">04</text>
 
-  <!-- OPPOSITE SIDE: Single Whisper-Clean Slim Metadata Pill -->
+  <!-- Opposite Slim Metadata Pill -->
   <g>
-    <rect x="142" y="34" width="220" height="28" rx="14" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/>
-    <circle cx="156" cy="48" r="2.8" fill="#14b8a6"/>
-    <text x="165" y="51.2" class="mono" font-size="9.2" font-weight="600" fill="#6a6d7a">GSAP · SpeakWatch · antitype.ai</text>
-    <path d="M 346,50.5 L 351.5,45 M 347.5,45 H 351.5 V 49" fill="none" stroke="#8c90a0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="150" y="34" width="220" height="28" rx="14" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/>
+    <circle cx="164" cy="48" r="2.8" fill="#14b8a6"/>
+    <text x="173" y="51.2" class="mono" font-size="9.2" font-weight="600" fill="#6a6d7a">GSAP · SpeakWatch · antitype.ai</text>
+    <path d="M 354,50.5 L 359.5,45 M 355.5,45 H 359.5 V 49" fill="none" stroke="#8c90a0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <!-- PRIMARY COMPACT STATION CARD -->
+  <!-- Primary Elevated Station Card -->
   <g>
-    <rect x="474" y="10" width="346" height="76" rx="16" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/>
-    <!-- 2px top accent bar -->
-    <rect x="494" y="10.5" width="306" height="2.2" rx="1.1" fill="url(#stGrad)"/>
+    <rect x="466" y="10" width="346" height="76" rx="16" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/>
+    <rect x="486" y="10.5" width="306" height="2.2" rx="1.1" fill="url(#stGrad)"/>
 
-    <!-- Kinetic Hardware Icon Well -->
-    <rect x="484" y="19" width="58" height="58" rx="12" fill="#ececf2" stroke="#dfe1ea" stroke-width="0.9"/>
+    <rect x="476" y="19" width="58" height="58" rx="12" fill="#ebedf4" stroke="#dfe1ea" stroke-width="0.9"/>
     
-    <g transform="translate(484,19)">
-      <!-- Crown buttons -->
+    <g transform="translate(476,19)">
       <rect x="24.5" y="5" width="9" height="5" rx="2.2" fill="#1ca09c"/>
       <rect x="40" y="10" width="6" height="4.5" rx="1.6" fill="#f59e0b" transform="rotate(36 43 12)"/>
-      <!-- Watch bezel & face -->
       <circle cx="29" cy="31" r="19" fill="#f8f9fc" stroke="#1ca09c" stroke-opacity="0.45" stroke-width="1.3"/>
       <circle cx="29" cy="31" r="15" fill="#ffffff"/>
       <path d="M 29,18 A 13,13 0 0 1 41.2,35.6" fill="none" stroke="#1ca09c" stroke-width="2.4" stroke-linecap="round"/>
-      <!-- Pulsing miniature voice soundwave bars -->
       <rect x="19" y="29" width="2.2" height="6" rx="1.1" fill="#14b8a6" class="wv1"/>
       <rect x="23" y="26" width="2.2" height="12" rx="1.1" fill="#0d9488" class="wv2"/>
       <rect x="33" y="27" width="2.2" height="10" rx="1.1" fill="#14b8a6" class="wv3"/>
       <rect x="37" y="29.5" width="2.2" height="5" rx="1.1" fill="#2dd4bf" class="wv1"/>
-      <!-- Smoothly sweeping stopwatch hand -->
       <g class="dial-hand">
         <line x1="29" y1="31" x2="29" y2="20" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
       </g>
@@ -104,13 +92,10 @@
       <circle cx="29" cy="31" r="1" fill="#ffffff"/>
     </g>
 
-    <!-- Sparse Title + Stat Pill -->
-    <text x="554" y="41.5" class="sans" font-size="14.5" font-weight="700" fill="#17181d" letter-spacing="-0.3">Antitype</text>
+    <text x="546" y="41.5" class="sans" font-size="14.5" font-weight="700" fill="#17181d" letter-spacing="-0.3">Antitype</text>
     
-        <rect x="754" y="26" width="52" height="22" rx="11" fill="#0f766e" fill-opacity="0.13" stroke="#0f766e" stroke-opacity="0.3" stroke-width="0.9"/>
-        <text x="780.0" y="40.3" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#0f766e">Voice</text>
-
-    <!-- Ultra-lean 3-4 word caption -->
-    <text x="554" y="64" class="sans" font-size="11.6" font-weight="500" fill="#6a6d7a">Voice hardware · zero typing</text>
+        <rect x="746" y="26" width="52" height="22" rx="11" fill="#0f766e" fill-opacity="0.13" stroke="#0f766e" stroke-opacity="0.3" stroke-width="0.9"/>
+        <text x="772.0" y="40.3" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#0f766e">Voice</text>
+    <text x="546" y="64" class="sans" font-size="11.6" font-weight="500" fill="#6a6d7a">Voice hardware · zero typing</text>
   </g>
 </svg>

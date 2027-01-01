@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 42" width="840" height="42" role="img" aria-label="Studio and Engineering Index Table Header">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" width="840" height="72" role="img" aria-label="03 — Studio and Engineering Index">
   <defs>
     <style>
       .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
       @keyframes topShimmer {
         0% { transform: translateX(-240px); opacity: 0; }
         14% { opacity: 0.9; }
-        58% { transform: translateX(900px); opacity: 0.9; }
-        66%, 100% { transform: translateX(900px); opacity: 0; }
+        58% { transform: translateX(880px); opacity: 0.9; }
+        66%, 100% { transform: translateX(880px); opacity: 0; }
+      }
+      @keyframes dashBreath {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.58; }
       }
       .top-shimmer { animation: topShimmer 7.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .iris-dash { animation: dashBreath 5.4s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
       }
@@ -28,34 +33,41 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <clipPath id="idxTopClip">
-      <path d="M 4,42 V 24 A 20,20 0 0 1 24,4 H 816 A 20,20 0 0 1 836,24 V 42 Z"/>
+    <clipPath id="panelTopClip">
+      <path d="M 28,72 V 52 A 14,14 0 0 1 42,38 H 798 A 14,14 0 0 1 812,52 V 72 Z"/>
     </clipPath>
 
-    <clipPath id="idxTopBar">
-      <rect x="4" y="4" width="832" height="1.6"/>
+    <clipPath id="panelTopLine">
+      <rect x="28" y="38" width="784" height="1.5"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#idxTopClip)">
-    <rect x="4" y="4" width="832" height="38" fill="#15171e"/>
-    <!-- Matching 1.5px iridescent prism top shimmer (identical to 04) -->
-    <g clip-path="url(#idxTopBar)">
-      <rect x="4" y="4" width="832" height="1.6" fill="url(#idxIris)" opacity="0.55"/>
-      <rect x="0" y="3.8" width="210" height="2" fill="url(#idxSheen)" class="top-shimmer"/>
+  <!-- Unified Canvas Band (x=4..836, flat top & bottom) -->
+  <rect x="4" y="0" width="832" height="72" fill="#14161e"/>
+  <line x1="4.5" y1="0" x2="4.5" y2="72" stroke="#2a2e3d" stroke-width="1"/>
+  <line x1="835.5" y1="0" x2="835.5" y2="72" stroke="#2a2e3d" stroke-width="1"/>
+
+  <!-- Integrated Internal Section Divider + Eyebrow -->
+  <line x1="28" y1="1" x2="812" y2="1" stroke="#232736" stroke-width="1"/>
+  <text x="28" y="25.5" class="mono" font-size="10.5" font-weight="700" fill="#f3f4f8" letter-spacing="0.8">03</text>
+  <rect x="49" y="21.1" width="18" height="1.8" rx="0.9" fill="url(#idxIris)" class="iris-dash"/>
+  <text x="76" y="25.5" class="mono" font-size="10.5" font-weight="600" fill="#b8bccb" letter-spacing="1.5">STUDIO &amp; ENGINEERING INDEX</text>
+  <text x="812" y="25.5" class="mono" font-size="9.5" font-weight="600" fill="#686d80" text-anchor="end" letter-spacing="1.2">KC-LI.COM + AGENT SYSTEMS</text>
+
+  <!-- Elevated Inset Table Sub-Panel Top Cap (x=28..812, rx=14 top corners) -->
+  <g clip-path="url(#panelTopClip)">
+    <rect x="28" y="38" width="784" height="34" fill="#1a1d27"/>
+    <g clip-path="url(#panelTopLine)">
+      <rect x="28" y="38" width="784" height="1.5" fill="url(#idxIris)" opacity="0.58"/>
+      <rect x="28" y="37.8" width="200" height="2" fill="url(#idxSheen)" class="top-shimmer"/>
     </g>
-    <line x1="24" y1="6.2" x2="816" y2="6.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
   </g>
+  <path d="M 28.5,72 V 52 A 13.5,13.5 0 0 1 42,38.5 H 798 A 13.5,13.5 0 0 1 811.5,52 V 72" fill="none" stroke="#272b3a" stroke-width="1"/>
 
-  <!-- Outer Shell Top Cap Border (flush bottom at y=42, zero bottom stroke) -->
-  <path d="M 4.5,42 V 24 A 19.5,19.5 0 0 1 24,4.5 H 816 A 19.5,19.5 0 0 1 835.5,24 V 42" fill="none" stroke="#2a2e3d" stroke-width="1"/>
-
-  <!-- Uppercase Mono Table Column Headers -->
-  <text x="30" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">PROJECT</text>
-  <text x="194" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">DOMAIN</text>
-  <text x="294" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">SUMMARY</text>
-  <text x="632" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">SCALE / SIGNAL</text>
-
-  <!-- Inner Full-Width Horizontal Header Divider -->
-  <line x1="24" y1="41.5" x2="816" y2="41.5" stroke="#222634" stroke-width="1"/>
+  <!-- Column Headers -->
+  <text x="48" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">PROJECT</text>
+  <text x="202" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">DOMAIN</text>
+  <text x="294" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">SUMMARY</text>
+  <text x="616" y="59" class="mono" font-size="9.2" font-weight="700" fill="#858a9e" letter-spacing="0.95">SCALE / SIGNAL</text>
+  <line x1="44" y1="71.5" x2="796" y2="71.5" stroke="#232736" stroke-width="1"/>
 </svg>

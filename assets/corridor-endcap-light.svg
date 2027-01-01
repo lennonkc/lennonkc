@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 66" width="840" height="66" role="img" aria-label="Explore DisplayHub, CedarAgent, CedarArm, On-Device AI and all 14 works on kc-li.com">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" width="840" height="72" role="img" aria-label="Explore DisplayHub, CedarAgent, CedarArm, On-Device AI and all 14 works on kc-li.com">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
       .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
-      @keyframes arrowNudge {
-        0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(2.5px, -1.6px); }
-      }
-      @keyframes irisBreath {
-        0%, 100% { opacity: 0.45; transform: scale(1); }
-        50% { opacity: 0.85; transform: scale(1.18); }
-      }
+      @keyframes arrowNudge { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(2.5px, -1.6px); } }
+      @keyframes irisBreath { 0%, 100% { opacity: 0.45; transform: scale(1); } 50% { opacity: 0.85; transform: scale(1.18); } }
       .nudge { animation: arrowNudge 2.4s ease-in-out infinite; }
       .cap-aura { transform-box: fill-box; transform-origin: center; animation: irisBreath 3.2s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -25,12 +19,13 @@
     </pattern>
   </defs>
 
-  <!-- Outer Shell Bottom Cap (x=4..836, flush top y=0, rounded bottom y=62) -->
-  <path d="M 4,0 V 42 A 20,20 0 0 0 24,62 H 816 A 20,20 0 0 0 836,42 V 0 Z" fill="#f5f5f8"/>
-  <path d="M 4.5,0 V 42 A 19.5,19.5 0 0 0 24,61.5 H 816 A 19.5,19.5 0 0 0 835.5,42 V 0" fill="none" stroke="#dfe1ea" stroke-width="1"/>
+  <!-- Unified Continuous Studio Canvas (x=4..836, FLAT top & bottom — 06 footer joins seamlessly below!) -->
+  <rect x="4" y="0" width="832" height="72" fill="#f4f5f8"/>
+  <line x1="4.5" y1="0" x2="4.5" y2="72" stroke="#dfe1ea" stroke-width="1"/>
+  <line x1="835.5" y1="0" x2="835.5" y2="72" stroke="#dfe1ea" stroke-width="1"/>
 
   <!-- Road Endcap entering flush at y=0 (x=390..450) -->
-  <path d="M 390,0 V 10 A 10,10 0 0 0 400,20 H 440 A 10,10 0 0 0 450,10 V 0 Z" fill="#ececf2"/>
+  <path d="M 390,0 V 10 A 10,10 0 0 0 400,20 H 440 A 10,10 0 0 0 450,10 V 0 Z" fill="#ebedf4"/>
   <path d="M 390,0 V 10 A 10,10 0 0 0 400,20 H 440 A 10,10 0 0 0 450,10 V 0 Z" fill="url(#dot6)"/>
   <path d="M 390.5,0 V 10 A 9.5,9.5 0 0 0 400,19.5 H 440 A 9.5,9.5 0 0 0 449.5,10 V 0" fill="none" stroke="#dfe1ea" stroke-width="1"/>
 
@@ -40,16 +35,16 @@
   <circle cx="420" cy="10" r="7.4" fill="#17181d"/>
   <text x="420" y="12.8" text-anchor="middle" class="mono" font-size="7.6" font-weight="800" fill="#ffffff">14</text>
 
-  <!-- 4 Crisp Studio Flagship Mini-Chips -->
-  <rect x="22" y="27" width="96" height="24" rx="12" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/><circle cx="34" cy="39" r="3" fill="#ff3d9a"/><text x="43" y="42.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">DisplayHub</text><rect x="126" y="27" width="98" height="24" rx="12" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/><circle cx="138" cy="39" r="3" fill="#ea580c"/><text x="147" y="42.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">CedarAgent</text><rect x="232" y="27" width="88" height="24" rx="12" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/><circle cx="244" cy="39" r="3" fill="#7c3aed"/><text x="253" y="42.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">CedarArm</text><rect x="328" y="27" width="108" height="24" rx="12" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/><circle cx="340" cy="39" r="3" fill="#f59e0b"/><text x="349" y="42.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">On-Device AI</text>
+  <!-- 4 Crisp Studio Flagship Mini-Chips (left aligned x=28) -->
+  <rect x="28" y="30" width="96" height="24" rx="12" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/><circle cx="40" cy="42" r="3" fill="#ff3d9a"/><text x="49" y="45.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">DisplayHub</text><rect x="132" y="30" width="98" height="24" rx="12" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/><circle cx="144" cy="42" r="3" fill="#ea580c"/><text x="153" y="45.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">CedarAgent</text><rect x="238" y="30" width="88" height="24" rx="12" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/><circle cx="250" cy="42" r="3" fill="#7c3aed"/><text x="259" y="45.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">CedarArm</text><rect x="334" y="30" width="108" height="24" rx="12" fill="#ffffff" stroke="#e4e6ef" stroke-width="1"/><circle cx="346" cy="42" r="3" fill="#f59e0b"/><text x="355" y="45.5" class="sans" font-size="10.8" font-weight="600" fill="#434654">On-Device AI</text>
 
-  <!-- Right Portal CTA Pill with Subtle Nudging Arrow -->
+  <!-- Right Portal CTA Pill (right aligned to exact x=812) -->
   <g>
-    <rect x="572" y="26" width="246" height="26" rx="13" fill="url(#ctaBg)" stroke="#17181d" stroke-width="1"/>
-    <rect x="618" y="49.8" width="154" height="2.2" rx="1.1" fill="url(#iris)"/>
-    <text x="687" y="42.5" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#ffffff">Explore all 14 works on kc-li.com</text>
+    <rect x="566" y="29" width="246" height="26" rx="13" fill="url(#ctaBg)" stroke="#17181d" stroke-width="1"/>
+    <rect x="612" y="52.8" width="154" height="2.2" rx="1.1" fill="url(#iris)"/>
+    <text x="681" y="45.5" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#ffffff">Explore all 14 works on kc-li.com</text>
     <g class="nudge">
-      <path d="M 796,42 L 802.5,35.5 M 797.5,35.5 H 802.5 V 40.5" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 790,45 L 796.5,38.5 M 791.5,38.5 H 796.5 V 43.5" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
 </svg>
