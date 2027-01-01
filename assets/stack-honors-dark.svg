@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 172" width="840" height="172" role="img" aria-label="Architecture Stack and Honors">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes ledHalo {
+        0%, 100% { transform: scale(1); opacity: 0.14; }
+        22% { transform: scale(2.1); opacity: 0.48; }
+        48% { transform: scale(1.1); opacity: 0.12; }
+      }
+      @keyframes ledCore {
+        0%, 100% { opacity: 0.72; }
+        22% { opacity: 1; }
+        48% { opacity: 0.72; }
+      }
+      @keyframes topShimmer {
+        0% { transform: translateX(-240px); opacity: 0; }
+        14% { opacity: 0.9; }
+        58% { transform: translateX(900px); opacity: 0.9; }
+        66%, 100% { transform: translateX(900px); opacity: 0; }
+      }
+
+      .led-h1 { animation: ledHalo 5.2s ease-in-out 0s infinite; }
+      .led-c1 { animation: ledCore 5.2s ease-in-out 0s infinite; }
+      .led-h2 { animation: ledHalo 5.2s ease-in-out 1.3s infinite; }
+      .led-c2 { animation: ledCore 5.2s ease-in-out 1.3s infinite; }
+      .led-h3 { animation: ledHalo 5.2s ease-in-out 2.6s infinite; }
+      .led-c3 { animation: ledCore 5.2s ease-in-out 2.6s infinite; }
+      .led-h4 { animation: ledHalo 5.2s ease-in-out 3.9s infinite; }
+      .led-c4 { animation: ledCore 5.2s ease-in-out 3.9s infinite; }
+      .top-shimmer { animation: topShimmer 7.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+
+    <linearGradient id="shIris" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="shSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="shDots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.68" fill="#3a4054" fill-opacity="0.65"/>
+    </pattern>
+
+    <radialGradient id="shFade" cx="95%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="shMask">
+      <rect x="4" y="4" width="832" height="164" fill="url(#shFade)"/>
+    </mask>
+
+    <clipPath id="shClip">
+      <rect x="4" y="4" width="832" height="164" rx="20"/>
+    </clipPath>
+
+    <clipPath id="shTopLine">
+      <rect x="4" y="4" width="832" height="1.6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#shClip)">
+    <rect x="4" y="4" width="832" height="164" fill="#15171e"/>
+    <rect x="520" y="4" width="316" height="164" fill="url(#shDots)" mask="url(#shMask)"/>
+
+    <!-- Whisper-subtle prism top micro-accent shimmer -->
+    <g clip-path="url(#shTopLine)">
+      <rect x="4" y="4" width="832" height="1.6" fill="url(#shIris)" opacity="0.55"/>
+      <rect x="0" y="3.8" width="210" height="2" fill="url(#shSheen)" class="top-shimmer"/>
+    </g>
+    <line x1="24" y1="6.2" x2="816" y2="6.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
+  </g>
+
+  <!-- Crisp 1px Outer Border (x=4..836, rx=20) -->
+  <rect x="4.5" y="4.5" width="831" height="163" rx="19.5" fill="none" stroke="#2a2e3d" stroke-width="1"/>
+
+  <!-- Vertical 54% / 46% Column Hairline Divider -->
+  <line x1="456" y1="18" x2="456" y2="154" stroke="#252938" stroke-width="1"/>
+
+  <!-- LEFT COLUMN (54%): 4 Architecture Stack Tracks with staggered breathing LEDs -->
+  <g>
+    <!-- Track 1 -->
+    <g transform="translate(30.5, 20.5)">
+      <circle cx="0" cy="0" r="3.2" fill="#a78bfa" class="led-h1"/>
+      <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="1.4" fill="#a78bfa" class="led-c1"/>
+    </g>
+    <text x="40" y="23.5" class="mono" font-size="9" font-weight="700" fill="#858a9e" letter-spacing="1.2">AGENT FLEET</text>
+    <text x="28" y="39" class="sans" font-size="11.8" font-weight="500" fill="#f3f4f8">Claude Agent SDK  ·  Claude Code  ·  MCP  ·  LangGraph  ·  RAG</text>
+    <line x1="28" y1="47.5" x2="436" y2="47.5" stroke="#252938" stroke-width="1"/>
+
+    <!-- Track 2 -->
+    <g transform="translate(30.5, 59)">
+      <circle cx="0" cy="0" r="3.2" fill="#60a5fa" class="led-h2"/>
+      <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="1.4" fill="#60a5fa" class="led-c2"/>
+    </g>
+    <text x="40" y="62" class="mono" font-size="9" font-weight="700" fill="#858a9e" letter-spacing="1.2">SYSTEMS &amp; FULL-STACK</text>
+    <text x="28" y="77.5" class="sans" font-size="11.8" font-weight="500" fill="#f3f4f8">Rust (Tokio / Axum)  ·  Python  ·  TypeScript  ·  React 19  ·  Node</text>
+    <line x1="28" y1="86" x2="436" y2="86" stroke="#252938" stroke-width="1"/>
+
+    <!-- Track 3 -->
+    <g transform="translate(30.5, 97.5)">
+      <circle cx="0" cy="0" r="3.2" fill="#fb923c" class="led-h3"/>
+      <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="1.4" fill="#fb923c" class="led-c3"/>
+    </g>
+    <text x="40" y="100.5" class="mono" font-size="9" font-weight="700" fill="#858a9e" letter-spacing="1.2">PHYSICAL &amp; EDGE AI</text>
+    <text x="28" y="116" class="sans" font-size="11.8" font-weight="500" fill="#f3f4f8">ESP32-S3  ·  Amlogic NPU  ·  Gemma 4  ·  SmolVLA  ·  SO-ARM101</text>
+    <line x1="28" y1="124.5" x2="436" y2="124.5" stroke="#252938" stroke-width="1"/>
+
+    <!-- Track 4 -->
+    <g transform="translate(30.5, 136)">
+      <circle cx="0" cy="0" r="3.2" fill="#f472b6" class="led-h4"/>
+      <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="1.4" fill="#f472b6" class="led-c4"/>
+    </g>
+    <text x="40" y="139" class="mono" font-size="9" font-weight="700" fill="#858a9e" letter-spacing="1.2">AI MEDIA &amp; CRAFT</text>
+    <text x="28" y="154.5" class="sans" font-size="11.8" font-weight="500" fill="#f3f4f8">Seedance 2.0  ·  Seedream 5.0  ·  MiniMax TTS  ·  Figma  ·  AE</text>
+  </g>
+
+  <!-- RIGHT COLUMN (46%): 4 Verified Honors (pixel-aligned rows) -->
+  <g>
+    <!-- Honor 1 -->
+    <text x="478" y="24.5" class="mono" font-size="9.5" font-weight="700" fill="#60a5fa">2026</text>
+    <text x="536" y="24.5" class="sans" font-size="11.8" font-weight="600" fill="#f3f4f8">Google Cloud AI Builder Cup</text>
+    <text x="536" y="39" class="sans" font-size="10.8" font-weight="400" fill="#858a9e">Global Top 10 · APAC Featured Builder</text>
+    <line x1="478" y1="47.5" x2="812" y2="47.5" stroke="#252938" stroke-width="1"/>
+
+    <!-- Honor 2 -->
+    <text x="478" y="63" class="mono" font-size="9.5" font-weight="700" fill="#858a9e">2026</text>
+    <text x="536" y="63" class="sans" font-size="11.8" font-weight="600" fill="#f3f4f8">Four Invention Patents</text>
+    <text x="536" y="77.5" class="sans" font-size="10.8" font-weight="400" fill="#858a9e">SDMC · Dual-Screen UX &amp; Digital Humans</text>
+    <line x1="478" y1="86" x2="812" y2="86" stroke="#252938" stroke-width="1"/>
+
+    <!-- Honor 3 -->
+    <text x="478" y="101.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e">2026</text>
+    <text x="536" y="101.5" class="sans" font-size="11.8" font-weight="600" fill="#f3f4f8">143 Engineers Taught</text>
+    <text x="536" y="116" class="sans" font-size="10.8" font-weight="400" fill="#858a9e">Agentic Coding Workflows · 5 Sessions</text>
+    <line x1="478" y1="124.5" x2="812" y2="124.5" stroke="#252938" stroke-width="1"/>
+
+    <!-- Honor 4 -->
+    <text x="478" y="140" class="mono" font-size="9.5" font-weight="700" fill="#858a9e">2019–25</text>
+    <text x="536" y="140" class="sans" font-size="11.8" font-weight="600" fill="#f3f4f8">HP &amp; Thrasio Hackathon Champion</text>
+    <text x="536" y="154.5" class="sans" font-size="10.8" font-weight="400" fill="#858a9e">Dream Factory 2019 · Stack Tank 2025</text>
+  </g>
+</svg>

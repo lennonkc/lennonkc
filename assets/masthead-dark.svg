@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="840" height="228" role="img" aria-label="Kuncheng Li — AI Engineer · One engineer, a fleet of 20+ AI agents">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes prismSheen {
+        0% { transform: translateX(-280px); opacity: 0; }
+        10% { opacity: 1; }
+        62% { transform: translateX(920px); opacity: 1; }
+        68%, 100% { transform: translateX(920px); opacity: 0; }
+      }
+      @keyframes bloomBreath {
+        0%, 100% { opacity: 0.20; }
+        50% { opacity: 0.36; }
+      }
+      @keyframes ringPulse {
+        0% { transform: scale(1); opacity: 0.55; }
+        75% { transform: scale(2.15); opacity: 0; }
+        100% { transform: scale(2.15); opacity: 0; }
+      }
+      @keyframes dotBreath {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.58; }
+      }
+      @keyframes liGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.84; }
+      }
+      @keyframes kcSheen {
+        0%, 14% { transform: translateX(-46px); opacity: 0; }
+        20% { opacity: 1; }
+        44% { transform: translateX(52px); opacity: 1; }
+        50%, 100% { transform: translateX(52px); opacity: 0; }
+      }
+
+      .prism-sheen { animation: prismSheen 5.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .iris-bloom { animation: bloomBreath 6.2s ease-in-out infinite; }
+      .ring-pulse { animation: ringPulse 3.6s ease-out infinite; }
+      .dot-breath { animation: dotBreath 3.6s ease-in-out infinite; }
+      .li-glow { animation: liGlow 6.2s ease-in-out infinite; }
+      .kc-sheen { animation: kcSheen 6.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+
+    <linearGradient id="irisLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="kcSheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="irisLi" gradientUnits="userSpaceOnUse" x1="232" y1="56" x2="266" y2="88">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="irisBuilder" gradientUnits="userSpaceOnUse" x1="94" y1="128" x2="147" y2="141">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="irisCurious" gradientUnits="userSpaceOnUse" x1="205" y1="128" x2="322" y2="141">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="kcFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#242836"/>
+      <stop offset="100%" stop-color="#191c26"/>
+    </linearGradient>
+
+    <linearGradient id="kcSig" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4fd8"/>
+      <stop offset="50%" stop-color="#ff9a3c"/>
+      <stop offset="100%" stop-color="#7a5cff"/>
+    </linearGradient>
+
+    <pattern id="microDots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.72" fill="#3a4054" fill-opacity="0.65"/>
+    </pattern>
+
+    <radialGradient id="dotFade" cx="88%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <mask id="dotMask">
+      <rect x="4" y="4" width="832" height="220" fill="url(#dotFade)"/>
+    </mask>
+
+    <filter id="prismBloom" x="-4%" y="-140%" width="108%" height="400%">
+      <feGaussianBlur stdDeviation="7.5"/>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="832" height="220" rx="20"/>
+    </clipPath>
+
+    <clipPath id="topPrismClip">
+      <rect x="4" y="4" width="832" height="2.6"/>
+    </clipPath>
+
+    <clipPath id="kcClip">
+      <rect x="0" y="0" width="30" height="30" rx="8.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Architectural Card Body -->
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="4" width="832" height="220" fill="#15171e"/>
+
+    <!-- Whisper-quiet right-corner 6px micro-dot watermark -->
+    <rect x="480" y="4" width="356" height="220" fill="url(#microDots)" mask="url(#dotMask)"/>
+
+    <!-- Gently breathing ambient iris bloom underneath top edge -->
+    <rect x="20" y="2" width="800" height="9" fill="url(#irisLine)" filter="url(#prismBloom)" class="iris-bloom"/>
+
+    <!-- Continuous 2.5px 5-stop iridescent prism hairline + flowing luminous sheen -->
+    <g clip-path="url(#topPrismClip)">
+      <rect x="4" y="4" width="832" height="2.6" fill="url(#irisLine)"/>
+      <rect x="0" y="3.8" width="230" height="3" fill="url(#sheenGrad)" class="prism-sheen"/>
+    </g>
+
+    <!-- Subtle top inner specular highlight below prism line -->
+    <line x1="24" y1="7.2" x2="816" y2="7.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.8"/>
+  </g>
+
+  <!-- Razor-sharp 1px architectural border (x=4..836, rx=20) -->
+  <rect x="4.5" y="4.5" width="831" height="219" rx="19.5" fill="none" stroke="#2a2e3d" stroke-width="1"/>
+
+  <!-- Left Column: Identity & Positioning -->
+  <g>
+    <!-- 01 Eyebrow with subtle breathing iris status dot -->
+    <g transform="translate(34.5, 34.5)">
+      <circle cx="0" cy="0" r="3" fill="none" stroke="url(#irisLine)" stroke-width="1" class="ring-pulse"/>
+      <circle cx="0" cy="0" r="2.4" fill="url(#irisLine)" class="dot-breath"/>
+    </g>
+    <text x="45" y="38" class="mono" font-size="10" font-weight="700" fill="#f3f4f8" letter-spacing="0.8">01</text>
+    <rect x="64" y="33.7" width="18" height="1.5" rx="0.75" fill="url(#irisLine)" opacity="0.85"/>
+    <text x="90" y="38" class="mono" font-size="10" font-weight="600" fill="#858a9e" letter-spacing="1.2">INTRO  ·  AI ENGINEER  ·  李昆乘  ·  SHENZHEN</text>
+
+    <!-- Display Name with Luminous Iridescent 'Li' -->
+    <text x="31" y="88" class="sans" font-size="44" font-weight="700" letter-spacing="-1.6">
+      <tspan fill="#f3f4f8">Kuncheng </tspan><tspan fill="url(#irisLi)" class="li-glow">Li</tspan>
+    </text>
+
+    <!-- Core Tagline -->
+    <text x="32" y="116" class="sans" font-size="15.5" font-weight="600" fill="#f3f4f8" letter-spacing="-0.25">One engineer, a fleet of 20+ AI agents.</text>
+
+    <!-- Quiet Motto Line with Iridescent Accents -->
+    <text x="32" y="140" class="sans" font-size="13.5" font-weight="600" letter-spacing="-0.1">
+      <tspan fill="#b8bccb">Dreamer.  </tspan><tspan fill="url(#irisBuilder)">Builder.  </tspan><tspan fill="#b8bccb">Believer.  </tspan><tspan fill="url(#irisCurious)">Endlessly curious.</tspan>
+    </text>
+
+    <!-- Clean 2-Line Positioning Bio -->
+    <text x="32" y="170" class="sans" font-size="12.5" font-weight="400" fill="#858a9e">Commanding parallel coding agents to ship products across Rust agent</text>
+    <text x="32" y="189" class="sans" font-size="12.5" font-weight="400" fill="#858a9e">runtimes, on-device edge AI, physical AI robotics &amp; AI-generated media.</text>
+  </g>
+
+  <!-- Crisp 1px Vertical Hairline Column Separator -->
+  <line x1="556" y1="24" x2="556" y2="204" stroke="#252938" stroke-width="1"/>
+
+  <!-- Right Column: Swiss Telemetry Table (4 tabular rows) -->
+  <g>
+    <!-- Row 1 -->
+    <text x="580" y="42" class="mono" font-size="9.2" font-weight="600" fill="#858a9e" letter-spacing="0.9">AGENTS ORCHESTRATED</text>
+    <text x="808" y="43" class="sans" font-size="18.5" font-weight="700" fill="#f3f4f8" text-anchor="end" letter-spacing="-0.4">20+</text>
+    <line x1="580" y1="54" x2="808" y2="54" stroke="#252938" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <text x="580" y="75" class="mono" font-size="9.2" font-weight="600" fill="#858a9e" letter-spacing="0.9">FLAGSHIP PRODUCTS</text>
+    <text x="808" y="76" class="sans" font-size="18.5" font-weight="700" fill="#f3f4f8" text-anchor="end" letter-spacing="-0.4">14</text>
+    <line x1="580" y1="87" x2="808" y2="87" stroke="#252938" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <text x="580" y="108" class="mono" font-size="9.2" font-weight="600" fill="#858a9e" letter-spacing="0.9">2026 CODE COMMITS</text>
+    <text x="808" y="109" class="sans" font-size="18.5" font-weight="700" fill="#f3f4f8" text-anchor="end" letter-spacing="-0.4">9,603</text>
+    <line x1="580" y1="120" x2="808" y2="120" stroke="#252938" stroke-width="1"/>
+
+    <!-- Row 4 -->
+    <text x="580" y="141" class="mono" font-size="9.2" font-weight="600" fill="#858a9e" letter-spacing="0.9">2026 AI TOKENS</text>
+    <text x="808" y="142" class="sans" font-size="18.5" font-weight="700" fill="#f3f4f8" text-anchor="end" letter-spacing="-0.4">54B</text>
+    <line x1="580" y1="153" x2="808" y2="153" stroke="#252938" stroke-width="1"/>
+
+    <!-- Bottom Micro-Badge: I ❤️ Building things -->
+    <g>
+      <rect x="580" y="172" width="146" height="28" rx="14" fill="#1d202b" stroke="#2a2e3d" stroke-width="1"/>
+      <g transform="translate(595, 186)">
+        <circle cx="0" cy="0" r="3.4" fill="none" stroke="url(#irisLine)" stroke-width="1" class="ring-pulse"/>
+        <circle cx="0" cy="0" r="3" fill="url(#irisLine)" class="dot-breath"/>
+      </g>
+      <text x="606" y="189.8" class="sans" font-size="11" font-weight="600" fill="#b8bccb">I</text>
+      <!-- Vector Heart (#ff3d7f) -->
+      <path d="M618.5 189.5c-.2 0-.4-.08-.55-.22l-3.1-2.92a2.52 2.52 0 0 1 0-3.62 2.47 2.47 0 0 1 3.54 0l.11.12.11-.12a2.47 2.47 0 0 1 3.54 0 2.52 2.52 0 0 1 0 3.62l-3.1 2.92c-.15.14-.35.22-.55.22z" fill="#ff3d7f"/>
+      <text x="628" y="189.8" class="sans" font-size="11" font-weight="600" fill="#b8bccb">Building things</text>
+    </g>
+
+    <!-- Minimalist KC Mark with silky diagonal glass sheen -->
+    <g transform="translate(778, 171)">
+      <g clip-path="url(#kcClip)">
+        <rect x="0" y="0" width="30" height="30" fill="url(#kcFace)"/>
+        <g fill="none" stroke="#f3f4f8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7.8 9.2v10.2"/>
+          <path d="M12.8 9.2l-4.6 5.1 4.8 5.1"/>
+          <path d="M23.5 11.4a4.7 4.7 0 1 0 0 5.8"/>
+        </g>
+        <rect x="9.5" y="23.2" width="11" height="2" rx="1" fill="url(#kcSig)"/>
+        <!-- Subtle diagonal sheen across KC emblem -->
+        <g transform="skewX(-20)">
+          <rect x="0" y="-4" width="14" height="38" fill="url(#kcSheenGrad)" class="kc-sheen"/>
+        </g>
+      </g>
+      <rect x="0.5" y="0.5" width="29" height="29" rx="8" fill="none" stroke="#32374a" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

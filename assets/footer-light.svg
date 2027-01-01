@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 62" width="840" height="62" role="img" aria-label="06 Contact — Let's build something good. kc-li.com · lennonlkc@gmail.com">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes orbRing {
+        0% { transform: scale(1); opacity: 0.52; }
+        72% { transform: scale(2.15); opacity: 0; }
+        100% { transform: scale(2.15); opacity: 0; }
+      }
+      @keyframes orbCore {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.62; }
+      }
+      @keyframes ftSheen {
+        0% { transform: translateX(-260px); opacity: 0; }
+        10% { opacity: 1; }
+        60% { transform: translateX(920px); opacity: 1; }
+        68%, 100% { transform: translateX(920px); opacity: 0; }
+      }
+
+      .orb-ring { animation: orbRing 4.2s ease-out infinite; }
+      .orb-core { animation: orbCore 4.2s ease-in-out infinite; }
+      .ft-sheen { animation: ftSheen 6.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+
+    <linearGradient id="ftIris" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="ftSheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="ftClip">
+      <rect x="4" y="4" width="832" height="54" rx="20"/>
+    </clipPath>
+
+    <clipPath id="ftBarClip">
+      <rect x="4" y="55.8" width="832" height="2.2"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ftClip)">
+    <rect x="4" y="4" width="832" height="54" fill="#f5f5f8"/>
+    <!-- Bottom 2.2px iridescent prism hairline + flowing luminous sheen -->
+    <g clip-path="url(#ftBarClip)">
+      <rect x="4" y="55.8" width="832" height="2.2" fill="url(#ftIris)"/>
+      <rect x="0" y="55.6" width="220" height="2.6" fill="url(#ftSheenGrad)" class="ft-sheen"/>
+    </g>
+  </g>
+
+  <rect x="4.5" y="4.5" width="831" height="53" rx="19.5" fill="none" stroke="#dfe1ea" stroke-width="1"/>
+
+  <!-- Gently Breathing Iridescent Orb + 06 Contact -->
+  <g transform="translate(28, 30.5)">
+    <circle cx="0" cy="0" r="3.6" fill="none" stroke="url(#ftIris)" stroke-width="1.1" class="orb-ring"/>
+    <circle cx="0" cy="0" r="3.5" fill="url(#ftIris)" class="orb-core"/>
+  </g>
+  <text x="43" y="34" class="mono" font-size="10" font-weight="700" fill="#6a6d7a" letter-spacing="1.2">06 — CONTACT</text>
+
+  <!-- Symmetrical Hairline Tick -->
+  <line x1="146" y1="20" x2="146" y2="41" stroke="#e4e6ef" stroke-width="1"/>
+
+  <!-- Closing Signature -->
+  <text x="162" y="34.5" class="sans" font-size="13.5" font-weight="600" fill="#17181d" letter-spacing="-0.2">Let&apos;s build something good.</text>
+
+  <!-- Right-Aligned Direct Coordinates -->
+  <text x="814" y="34" class="mono" font-size="10.5" text-anchor="end" letter-spacing="0.3">
+    <tspan fill="#434654" font-weight="600">kc-li.com</tspan><tspan fill="#8c90a0">  ·  </tspan><tspan fill="#6a6d7a" font-weight="500">lennonlkc@gmail.com</tspan>
+  </text>
+</svg>
