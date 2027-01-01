@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 42" width="840" height="42" role="img" aria-label="Studio and Engineering Index Table Header">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      @keyframes topShimmer {
+        0% { transform: translateX(-240px); opacity: 0; }
+        14% { opacity: 0.9; }
+        58% { transform: translateX(900px); opacity: 0.9; }
+        66%, 100% { transform: translateX(900px); opacity: 0; }
+      }
+      .top-shimmer { animation: topShimmer 7.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+
+    <linearGradient id="idxIris" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4fc3"/>
+      <stop offset="34%" stop-color="#ff8a3d"/>
+      <stop offset="54%" stop-color="#ffd36e"/>
+      <stop offset="76%" stop-color="#b06bff"/>
+      <stop offset="100%" stop-color="#3d7bff"/>
+    </linearGradient>
+
+    <linearGradient id="idxSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="idxTopClip">
+      <path d="M 4,42 V 24 A 20,20 0 0 1 24,4 H 816 A 20,20 0 0 1 836,24 V 42 Z"/>
+    </clipPath>
+
+    <clipPath id="idxTopBar">
+      <rect x="4" y="4" width="832" height="1.6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#idxTopClip)">
+    <rect x="4" y="4" width="832" height="38" fill="#15171e"/>
+    <!-- Matching 1.5px iridescent prism top shimmer (identical to 04) -->
+    <g clip-path="url(#idxTopBar)">
+      <rect x="4" y="4" width="832" height="1.6" fill="url(#idxIris)" opacity="0.55"/>
+      <rect x="0" y="3.8" width="210" height="2" fill="url(#idxSheen)" class="top-shimmer"/>
+    </g>
+    <line x1="24" y1="6.2" x2="816" y2="6.2" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.7"/>
+  </g>
+
+  <!-- Outer Shell Top Cap Border (flush bottom at y=42, zero bottom stroke) -->
+  <path d="M 4.5,42 V 24 A 19.5,19.5 0 0 1 24,4.5 H 816 A 19.5,19.5 0 0 1 835.5,24 V 42" fill="none" stroke="#2a2e3d" stroke-width="1"/>
+
+  <!-- Uppercase Mono Table Column Headers -->
+  <text x="30" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">PROJECT</text>
+  <text x="194" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">DOMAIN</text>
+  <text x="294" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">SUMMARY</text>
+  <text x="632" y="27.5" class="mono" font-size="9.5" font-weight="700" fill="#858a9e" letter-spacing="1.0">SCALE / SIGNAL</text>
+
+  <!-- Inner Full-Width Horizontal Header Divider -->
+  <line x1="24" y1="41.5" x2="816" y2="41.5" stroke="#222634" stroke-width="1"/>
+</svg>

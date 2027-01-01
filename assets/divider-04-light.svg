@@ -23,7 +23,7 @@
   <text x="6" y="21.5" class="mono" font-size="10.5" font-weight="700" fill="#17181d" letter-spacing="0.8">04</text>
   <rect x="27" y="17.1" width="18" height="1.8" rx="0.9" fill="url(#divIris)" class="iris-dash"/>
   <text x="54" y="21.5" class="mono" font-size="10.5" font-weight="600" fill="#434654" letter-spacing="1.6">ARCHITECTURE STACK &amp; HONORS</text>
-  <line x1="282" y1="18" x2="674" y2="18" stroke="#e4e6ef" stroke-width="1"/>
+  <line x1="282" y1="18" x2="674" y2="18" stroke="#e6e8f0" stroke-width="1"/>
   
   <text x="834" y="21.5" class="mono" font-size="9.5" font-weight="600" fill="#8c90a0" text-anchor="end" letter-spacing="1.25">TOOLKIT · RECOGNITION</text>
 </svg>

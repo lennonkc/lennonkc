@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 42" width="840" height="42" role="img" aria-label="DisplayHub — AI Home: 5-in-1 AI home &amp; TV hub with multi-agent UX (5 devices · 5s handoff)">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+      @keyframes ledHalo {
+        0%, 100% { transform: scale(1); opacity: 0.14; }
+        22% { transform: scale(2.1); opacity: 0.48; }
+        48% { transform: scale(1.1); opacity: 0.12; }
+      }
+      @keyframes ledCore {
+        0%, 100% { opacity: 0.72; }
+        22% { opacity: 1; }
+        48% { opacity: 0.72; }
+      }
+      .led-h { animation: ledHalo 4.8s ease-in-out 0s infinite; }
+      .led-c { animation: ledCore 4.8s ease-in-out 0s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <rect x="4" y="0" width="832" height="42" fill="#15171e"/>
+  <line x1="4.5" y1="0" x2="4.5" y2="42" stroke="#2a2e3d" stroke-width="1"/>
+  <line x1="835.5" y1="0" x2="835.5" y2="42" stroke="#2a2e3d" stroke-width="1"/>
+
+  <!-- Staggered Breathing Status LED -->
+  <g transform="translate(30.5, 21)">
+    <circle cx="0" cy="0" r="3.1" fill="#ff6bd0" class="led-h"/>
+    <rect x="-2.6" y="-2.6" width="5.2" height="5.2" rx="1.4" fill="#ff6bd0" class="led-c"/>
+  </g>
+
+  <!-- Project Title (Studio Clickable Blue) -->
+  <text x="44" y="25" class="sans" font-size="12.6" font-weight="700" fill="#6fa8ff" letter-spacing="-0.15">DisplayHub</text>
+
+  <!-- Muted Domain Label -->
+  <text x="194" y="25" class="sans" font-size="11.8" font-weight="500" fill="#949ab0">AI Home</text>
+
+  <!-- Crisp 1-Line Summary -->
+  <text x="294" y="25" class="sans" font-size="12" font-weight="400" fill="#cfd3e0">5-in-1 AI home &amp; TV hub with multi-agent UX</text>
+
+  <!-- Studio Recessed Rounded Monospace Signal Pill + Quiet Arrow -->
+  <rect x="630.5" y="9.5" width="166" height="23" rx="7" fill="#0f1117" stroke="#262b3a" stroke-width="1"/>
+  <text x="713.5" y="24.2" class="mono" font-size="9.6" font-weight="600" fill="#b8bccb" text-anchor="middle">5 devices · 5s handoff</text>
+  <path d="M806.5 24l5.5-5.5M807.5 18.5h4.5v4.5" fill="none" stroke="#686d80" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="24" y1="41.5" x2="816" y2="41.5" stroke="#222634" stroke-width="1"/>
+</svg>

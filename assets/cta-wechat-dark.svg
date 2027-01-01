@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 44" width="200" height="44" role="img" aria-label="Read Working with AI — Claude Code Guide">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 44" width="200" height="44" role="img" aria-label="Connect on WeChat (QR code)">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
@@ -19,13 +19,13 @@
         100% { transform: scale(2.05); opacity: 0; }
       }
       .glass-sweep {
-        animation: glassSweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) 0.9s infinite;
+        animation: glassSweep 7.5s cubic-bezier(0.4, 0, 0.2, 1) 0.45s infinite;
       }
       .dot-core {
-        animation: dotCore 7.5s ease-in-out 0.9s infinite;
+        animation: dotCore 7.5s ease-in-out 0.45s infinite;
       }
       .dot-halo {
-        animation: dotHalo 7.5s ease-out 0.9s infinite;
+        animation: dotHalo 7.5s ease-out 0.45s infinite;
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -61,13 +61,18 @@
   </g>
   <rect x="2.5" y="2.5" width="195" height="39" rx="11.5" fill="none" stroke="#2a2e3d" stroke-width="1"/>
   
-  <g fill="none" stroke="#e89a78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="14.5" y="15.5" width="15" height="13" rx="2.6"/>
-    <path d="M18 19.5l2.6 2.5-2.6 2.5"/>
-    <path d="M22.5 24.5h3.5"/>
+  <g stroke="#19b36b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back-left primary speech bubble -->
+    <path d="M19.8 15.2c-3.1 0-5.6 2.1-5.6 4.7 0 1.5.8 2.8 2.1 3.7l-.5 1.8 1.9-1c.7.2 1.4.3 2.1.3 3.1 0 5.6-2.1 5.6-4.8s-2.5-4.7-5.6-4.7z" fill="none"/>
+    <circle cx="17.9" cy="19.4" r="0.75" fill="#19b36b" stroke="none"/>
+    <circle cx="21.5" cy="19.4" r="0.75" fill="#19b36b" stroke="none"/>
+    <!-- Front-right secondary speech bubble -->
+    <path d="M25.4 20.4c-2.6 0-4.7 1.7-4.7 3.8s2.1 3.8 4.7 3.8c.6 0 1.1-.1 1.6-.3l1.6.9-.4-1.5c1.1-.7 1.9-1.8 1.9-2.9 0-2.1-2.1-3.8-4.7-3.8z" fill="#15171e"/>
+    <circle cx="23.9" cy="24" r="0.65" fill="#19b36b" stroke="none"/>
+    <circle cx="26.9" cy="24" r="0.65" fill="#19b36b" stroke="none"/>
   </g>
-  <text x="38" y="26.2" class="sans" font-size="12.2" font-weight="600" fill="#f3f4f8" letter-spacing="-0.15">Claude Code Guide</text>
-  <circle cx="165.5" cy="22" r="2.1" fill="#e89a78" class="dot-core"/>
+  <text x="38" y="26.2" class="sans" font-size="12.2" font-weight="600" fill="#f3f4f8" letter-spacing="-0.15">WeChat</text>
+  <circle cx="165.5" cy="22" r="2.1" fill="#19b36b" class="dot-core"/>
   <!-- Crisp geometric arrow-up-right -->
   <path d="M177 25.5l6.5-6.5M178.2 19h5.3v5.3" fill="none" stroke="#858a9e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

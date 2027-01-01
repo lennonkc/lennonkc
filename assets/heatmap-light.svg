@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="2.5D Studio Contribution Heatmap — 9,285 contributions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-label="2.5D Studio Contribution Heatmap — 9,285 contributions · 20+ Agents live spectrum">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', sans-serif; }
@@ -21,15 +21,32 @@
         0%, 100% { opacity: 1; }
         50% { opacity: 0.68; }
       }
-      @keyframes sliderGlide {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(16px); }
+      @keyframes eqA {
+        0%, 100% { transform: scaleY(0.96); }
+        35% { transform: scaleY(0.36); }
+        68% { transform: scaleY(0.84); }
+      }
+      @keyframes eqB {
+        0%, 100% { transform: scaleY(0.42); }
+        42% { transform: scaleY(1.0); }
+        76% { transform: scaleY(0.58); }
+      }
+      @keyframes eqC {
+        0%, 100% { transform: scaleY(0.78); }
+        28% { transform: scaleY(0.34); }
+        62% { transform: scaleY(0.98); }
+      }
+      @keyframes eqD {
+        0%, 100% { transform: scaleY(0.50); }
+        48% { transform: scaleY(0.95); }
+        82% { transform: scaleY(0.38); }
       }
       .sonar { transform-box: fill-box; transform-origin: center; animation: sonarRing 2.8s cubic-bezier(0.22,1,0.36,1) infinite; }
       .live-dot { animation: liveDot 2.8s ease-in-out infinite; }
       .sheen-bar { animation: sheenSweep 7.6s cubic-bezier(0.35,0,0.25,1) infinite; }
       .peak-alive { animation: peakBreath 3.4s ease-in-out infinite; }
-      .knob-glide { animation: sliderGlide 6.4s ease-in-out infinite; }
+      .eq-bar { transform-origin: 0px 0px; }
+      .eb0{animation:eqA 1.85s ease-in-out -0.15s infinite} .eb1{animation:eqB 2.15s ease-in-out -0.85s infinite} .eb2{animation:eqC 1.7s ease-in-out -0.4s infinite} .eb3{animation:eqD 2.35s ease-in-out -1.2s infinite} .eb4{animation:eqB 1.95s ease-in-out -0.55s infinite} .eb5{animation:eqA 2.25s ease-in-out -1.5s infinite} .eb6{animation:eqD 1.65s ease-in-out -0.3s infinite} .eb7{animation:eqC 2.45s ease-in-out -1.05s infinite} .eb8{animation:eqA 1.9s ease-in-out -0.7s infinite} .eb9{animation:eqB 2.1s ease-in-out -1.35s infinite} .eb10{animation:eqC 1.75s ease-in-out -0.25s infinite} .eb11{animation:eqD 2.3s ease-in-out -0.95s infinite}
       @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
     </style>
     <linearGradient id="iris" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ff4fc3"/><stop offset="35%" stop-color="#ff8a3d"/><stop offset="52%" stop-color="#ffd36e"/><stop offset="76%" stop-color="#b06bff"/><stop offset="100%" stop-color="#3d7bff"/></linearGradient>
@@ -56,14 +73,17 @@
   <circle cx="30" cy="26.5" r="3.6" fill="#19b36b" class="sonar"/>
   <circle cx="30" cy="26.5" r="3.6" fill="#19b36b" class="live-dot"/>
   <text x="42" y="31" class="sans" font-size="14" font-weight="700" fill="#17181d" letter-spacing="-0.3">9,285 contributions</text>
-  <text x="192" y="30.5" class="mono" font-size="9.5" font-weight="600" fill="#6a6d7a">last 12 months · 272 active days · 99% Commits</text>
+  <text x="190" y="30.5" class="mono" font-size="9.5" font-weight="600" fill="#6a6d7a">last 12 months · 272 active days · 99% Commits</text>
 
-  <!-- Animated Miniature Iris Hardware Slider -->
-  <rect x="572" y="21" width="94" height="11" rx="5.5" fill="#ececf2" stroke="#dfe1ea" stroke-width="0.9"/>
-  <rect x="574" y="23" width="66" height="7" rx="3.5" fill="url(#iris)" opacity="0.88"/>
-  <g class="knob-glide">
-    <circle cx="630" cy="26.5" r="5.5" fill="#ffffff" stroke="#dfe1ea" stroke-width="1"/>
-    <circle cx="630" cy="26.5" r="2.1" fill="#2f6bff"/>
+  <!-- Teenage Engineering / kc-li.com "20+ AGENTS" 12-Channel LED Spectrum Equalizer -->
+  <g>
+    <rect x="502" y="15.5" width="156" height="22" rx="7" fill="#e9ebf3" stroke="#d8dbe7" stroke-width="1"/>
+    <line x1="509" y1="16.4" x2="651" y2="16.4" stroke="#cfd3e2" stroke-opacity="0.7" stroke-width="0.8"/>
+    <line x1="509" y1="36.6" x2="651" y2="36.6" stroke="#ffffff" stroke-opacity="0.88" stroke-width="0.8"/>
+    <circle cx="512.5" cy="26.5" r="2.3" fill="url(#iris)" class="live-dot"/>
+    <text x="520" y="29.4" class="mono" font-size="8.4" font-weight="700" fill="#525666" letter-spacing="0.55">20+ AGENTS</text>
+    <line x1="583.5" y1="20" x2="583.5" y2="33" stroke="#cfd3e2" stroke-width="1"/>
+    <rect x="591.0" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(591.0,32.5)"><g class="eq-bar eb0"><rect x="0" y="-5.6" width="2.6" height="5.6" rx="1.3" fill="#ff4fc3"/></g></g><rect x="595.9" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(595.9,32.5)"><g class="eq-bar eb1"><rect x="0" y="-8.8" width="2.6" height="8.8" rx="1.3" fill="#ff609d"/></g></g><rect x="600.8" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(600.8,32.5)"><g class="eq-bar eb2"><rect x="0" y="-11.4" width="2.6" height="11.4" rx="1.3" fill="#ff7177"/></g></g><rect x="605.7" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(605.7,32.5)"><g class="eq-bar eb3"><rect x="0" y="-7.2" width="2.6" height="7.2" rx="1.3" fill="#ff8151"/></g></g><rect x="610.6" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(610.6,32.5)"><g class="eq-bar eb4"><rect x="0" y="-9.8" width="2.6" height="9.8" rx="1.3" fill="#ff9a48"/></g></g><rect x="615.5" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(615.5,32.5)"><g class="eq-bar eb5"><rect x="0" y="-12.0" width="2.6" height="12.0" rx="1.3" fill="#ffbb5e"/></g></g><rect x="620.4" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(620.4,32.5)"><g class="eq-bar eb6"><rect x="0" y="-8.6" width="2.6" height="8.6" rx="1.3" fill="#f7c87d"/></g></g><rect x="625.3" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(625.3,32.5)"><g class="eq-bar eb7"><rect x="0" y="-6.2" width="2.6" height="6.2" rx="1.3" fill="#d9a1b4"/></g></g><rect x="630.2" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(630.2,32.5)"><g class="eq-bar eb8"><rect x="0" y="-10.6" width="2.6" height="10.6" rx="1.3" fill="#bb79eb"/></g></g><rect x="635.1" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(635.1,32.5)"><g class="eq-bar eb9"><rect x="0" y="-11.6" width="2.6" height="11.6" rx="1.3" fill="#946fff"/></g></g><rect x="640.0" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(640.0,32.5)"><g class="eq-bar eb10"><rect x="0" y="-7.8" width="2.6" height="7.8" rx="1.3" fill="#6975ff"/></g></g><rect x="644.9" y="20.5" width="2.6" height="12" rx="1.3" fill="#646982" opacity="0.18"/><g transform="translate(644.9,32.5)"><g class="eq-bar eb11"><rect x="0" y="-5.4" width="2.6" height="5.4" rx="1.3" fill="#3d7bff"/></g></g>
   </g>
 
   <!-- 5-Level Studio Legend -->

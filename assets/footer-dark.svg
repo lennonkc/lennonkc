@@ -70,7 +70,7 @@
   <text x="43" y="34" class="mono" font-size="10" font-weight="700" fill="#858a9e" letter-spacing="1.2">06 — CONTACT</text>
 
   <!-- Symmetrical Hairline Tick -->
-  <line x1="146" y1="20" x2="146" y2="41" stroke="#252938" stroke-width="1"/>
+  <line x1="146" y1="20" x2="146" y2="41" stroke="#222634" stroke-width="1"/>
 
   <!-- Closing Signature -->
   <text x="162" y="34.5" class="sans" font-size="13.5" font-weight="600" fill="#f3f4f8" letter-spacing="-0.2">Let&apos;s build something good.</text>
